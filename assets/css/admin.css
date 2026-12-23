@@ -1,0 +1,19 @@
+.admin-menu .list-group-item {
+    background: transparent;
+    border: 0;
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+
+.admin-menu .list-group-item:hover {
+    background: #e9ecef;
+}
+
+.admin-menu .list-group-item.active {
+    background: #0d6efd;
+    color: #fff;
+}
+
+.admin-footer {
+    background: #e2e8f0;
+}
